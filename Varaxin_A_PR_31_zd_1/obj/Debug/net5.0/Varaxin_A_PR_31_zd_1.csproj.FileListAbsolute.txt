@@ -1,0 +1,16 @@
+C:\Вараксин ПР-21\Varaxin_A_PR_31_zd_1\bin\Debug\net5.0\Varaxin_A_PR_31_zd_1.exe
+C:\Вараксин ПР-21\Varaxin_A_PR_31_zd_1\bin\Debug\net5.0\Varaxin_A_PR_31_zd_1.deps.json
+C:\Вараксин ПР-21\Varaxin_A_PR_31_zd_1\bin\Debug\net5.0\Varaxin_A_PR_31_zd_1.runtimeconfig.json
+C:\Вараксин ПР-21\Varaxin_A_PR_31_zd_1\bin\Debug\net5.0\Varaxin_A_PR_31_zd_1.runtimeconfig.dev.json
+C:\Вараксин ПР-21\Varaxin_A_PR_31_zd_1\bin\Debug\net5.0\Varaxin_A_PR_31_zd_1.dll
+C:\Вараксин ПР-21\Varaxin_A_PR_31_zd_1\bin\Debug\net5.0\ref\Varaxin_A_PR_31_zd_1.dll
+C:\Вараксин ПР-21\Varaxin_A_PR_31_zd_1\bin\Debug\net5.0\Varaxin_A_PR_31_zd_1.pdb
+C:\Вараксин ПР-21\Varaxin_A_PR_31_zd_1\obj\Debug\net5.0\Varaxin_A_PR_31_zd_1.csproj.AssemblyReference.cache
+C:\Вараксин ПР-21\Varaxin_A_PR_31_zd_1\obj\Debug\net5.0\Varaxin_A_PR_31_zd_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Вараксин ПР-21\Varaxin_A_PR_31_zd_1\obj\Debug\net5.0\Varaxin_A_PR_31_zd_1.AssemblyInfoInputs.cache
+C:\Вараксин ПР-21\Varaxin_A_PR_31_zd_1\obj\Debug\net5.0\Varaxin_A_PR_31_zd_1.AssemblyInfo.cs
+C:\Вараксин ПР-21\Varaxin_A_PR_31_zd_1\obj\Debug\net5.0\Varaxin_A_PR_31_zd_1.csproj.CoreCompileInputs.cache
+C:\Вараксин ПР-21\Varaxin_A_PR_31_zd_1\obj\Debug\net5.0\Varaxin_A_PR_31_zd_1.dll
+C:\Вараксин ПР-21\Varaxin_A_PR_31_zd_1\obj\Debug\net5.0\ref\Varaxin_A_PR_31_zd_1.dll
+C:\Вараксин ПР-21\Varaxin_A_PR_31_zd_1\obj\Debug\net5.0\Varaxin_A_PR_31_zd_1.pdb
+C:\Вараксин ПР-21\Varaxin_A_PR_31_zd_1\obj\Debug\net5.0\Varaxin_A_PR_31_zd_1.genruntimeconfig.cache
